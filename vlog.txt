@@ -1,0 +1,400 @@
+22:46:37 run 46043937612.1 (check-proof #9591): no artifact yet (try 2)
+22:46:37 run 46043934689.1 (check-proof #9590): no artifact yet (try 2)
+22:46:38 run 46043953547.1 (check-proof #9594): no artifact yet (try 2)
+22:46:38 run 46043942334.1 (check-proof #9593): no artifact yet (try 2)
+22:46:39 run 46044032460.1 (check-proof #9599): no artifact yet (try 2)
+22:46:39 run 46044002154.1 (check-proof #9597): no artifact yet (try 2)
+22:46:40 run 46044042372.1 (check-proof #9600): no artifact yet (try 2)
+22:46:40 run 46044044833.1 (check-proof #9601): no artifact yet (try 2)
+22:46:41 run 46044067800.1 (check-proof #9604): no artifact yet (try 2)
+22:46:41 run 46044050072.1 (check-proof #9603): no artifact yet (try 2)
+22:46:42 run 46044103744.1 (check-proof #9606): no artifact yet (try 2)
+22:46:42 run 46044091272.1 (check-proof #9605): no artifact yet (try 2)
+22:46:43 run 46044127575.1 (check-proof #9607): no artifact yet (try 2)
+22:46:43 run 46044131995.1 (check-proof #9608): no artifact yet (try 2)
+22:46:44 run 46044168288.1 (check-proof #9609): no artifact yet (try 2)
+22:46:44 run 46044211067.1 (check-proof #9610): no artifact yet (try 2)
+22:46:45 run 46044231675.1 (check-proof #9612): no artifact yet (try 2)
+22:46:45 run 46044231847.1 (check-proof #9613): no artifact yet (try 2)
+22:46:46 run 46044243198.1 (check-proof #9615): no artifact yet (try 2)
+22:46:46 run 46044235017.1 (check-proof #9614): no artifact yet (try 2)
+22:46:47 run 46044276020.1 (check-proof #9616): no artifact yet (try 2)
+22:46:47 run 46044309237.1 (check-proof #9619): no artifact yet (try 2)
+22:46:48 run 46044333055.1 (check-proof #9621): no artifact yet (try 2)
+22:46:48 run 46044321352.1 (check-proof #9620): no artifact yet (try 2)
+22:46:49 run 46044360169.1 (check-proof #9623): no artifact yet (try 2)
+22:46:49 run 46044351079.1 (check-proof #9622): no artifact yet (try 2)
+22:46:50 merger: batch-check request refused
+22:46:50 run 46044397051.1 (check-proof #9625): no artifact yet (try 2)
+22:46:50 run 46044392110.1 (check-proof #9624): no artifact yet (try 2)
+22:46:51 run 46044412925.1 (check-proof #9628): no artifact yet (try 2)
+22:46:51 run 46044408932.1 (check-proof #9627): no artifact yet (try 2)
+22:46:53 run 46044452080.1 (check-proof #9630): no artifact yet (try 2)
+22:46:53 run 46044477352.1 (check-proof #9631): no artifact yet (try 2)
+22:46:54 run 46044510430.1 (check-proof #9634): no artifact yet (try 2)
+22:46:54 run 46044499916.1 (check-proof #9632): no artifact yet (try 2)
+22:46:55 run 46044550724.1 (check-proof #9637): no artifact yet (try 2)
+22:46:55 run 46044548219.1 (check-proof #9635): no artifact yet (try 2)
+22:46:56 run 46044583606.1 (check-proof #9640): no artifact yet (try 2)
+22:46:56 run 46044568636.1 (check-proof #9638): no artifact yet (try 2)
+22:46:57 run 46044585547.1 (check-proof #9641): no artifact yet (try 2)
+22:46:57 run 46044598232.1 (check-proof #9643): no artifact yet (try 2)
+22:46:58 run 46044598873.1 (check-proof #9644): no artifact yet (try 2)
+22:46:58 run 46044600846.1 (check-proof #9645): no artifact yet (try 2)
+22:46:59 run 46044618714.1 (check-proof #9646): no artifact yet (try 2)
+22:46:59 run 46044638321.1 (check-proof #9649): no artifact yet (try 2)
+22:47:00 run 46044656225.1 (check-proof #9651): no artifact yet (try 2)
+22:47:00 run 46044642042.1 (check-proof #9650): no artifact yet (try 2)
+22:47:01 run 46044662619.1 (check-proof #9653): no artifact yet (try 2)
+22:47:01 run 46044660923.1 (check-proof #9652): no artifact yet (try 2)
+22:47:02 run 46044672767.1 (check-proof #9655): no artifact yet (try 2)
+22:47:02 run 46044669478.1 (check-proof #9654): no artifact yet (try 2)
+22:47:03 run 46044683575.1 (check-proof #9656): no artifact yet (try 2)
+22:47:03 run 46044689275.1 (check-proof #9657): no artifact yet (try 2)
+22:47:04 run 46044701848.1 (check-proof #9658): no artifact yet (try 2)
+22:47:04 run 46044705617.1 (check-proof #9659): no artifact yet (try 2)
+22:47:05 run 46044705826.1 (check-proof #9660): no artifact yet (try 2)
+22:47:05 run 46044714559.1 (check-proof #9662): no artifact yet (try 2)
+22:47:06 run 46044716706.1 (check-proof #9663): no artifact yet (try 2)
+22:47:06 run 46044762853.1 (check-proof #9666): no artifact yet (try 2)
+22:47:07 run 46044782682.1 (check-proof #9671): no artifact yet (try 2)
+22:47:07 run 46044765452.1 (check-proof #9668): no artifact yet (try 2)
+22:47:08 run 46044800242.1 (check-proof #9673): no artifact yet (try 2)
+22:47:08 run 46044800534.1 (check-proof #9674): no artifact yet (try 2)
+22:47:09 run 46044821440.1 (check-proof #9679): no artifact yet (try 2)
+22:47:09 run 46044817278.1 (check-proof #9678): no artifact yet (try 2)
+22:47:10 run 46044831572.1 (check-proof #9683): no artifact yet (try 2)
+22:47:10 run 46044827569.1 (check-proof #9681): no artifact yet (try 2)
+22:47:11 run 46044841062.1 (check-proof #9684): no artifact yet (try 2)
+22:47:11 run 46044844186.1 (check-proof #9686): no artifact yet (try 2)
+22:47:13 run 46044850960.1 (check-proof #9687): no artifact yet (try 2)
+22:47:13 run 46044863054.1 (check-proof #9688): no artifact yet (try 2)
+22:47:14 run 46044865120.1 (check-proof #9689): no artifact yet (try 2)
+22:47:14 run 46044870219.1 (check-proof #9690): no artifact yet (try 2)
+22:47:15 run 46044871946.1 (check-proof #9692): no artifact yet (try 2)
+22:47:15 run 46044884532.1 (check-proof #9694): no artifact yet (try 2)
+22:47:16 run 46044894923.1 (check-proof #9695): no artifact yet (try 2)
+22:47:16 run 46044909769.1 (check-proof #9696): no artifact yet (try 2)
+22:47:17 run 46044915348.1 (check-proof #9698): no artifact yet (try 2)
+22:47:17 run 46044915322.1 (check-proof #9697): no artifact yet (try 2)
+22:47:18 run 46044927056.1 (check-proof #9699): no artifact yet (try 2)
+22:47:18 run 46044930452.1 (check-proof #9700): no artifact yet (try 2)
+22:47:19 run 46044943804.1 (check-proof #9702): no artifact yet (try 2)
+22:47:19 run 46044946769.1 (check-proof #9703): no artifact yet (try 2)
+22:47:20 #90506 head 3f7ba7e56a10: redo (not marked given), no check-proof run, left to the batch census
+22:47:20 run 46044950025.1 (check-proof #9704): no artifact yet (try 2)
+22:47:20 run 46044959641.1 (check-proof #9705): no artifact yet (try 2)
+22:47:20 #90514 head aa61494ac909: redo (not marked given), no check-proof run, left to the batch census
+22:47:20 #90515 head b93761537b81: redo (not marked given), no check-proof run, left to the batch census
+22:47:20 #90534 head fa7a4a4f62e7: redo (not marked given), no check-proof run, left to the batch census
+22:47:21 #90538 head 661903375740: redo (not marked given), no check-proof run, left to the batch census
+22:47:21 #90541 head 900ee52a99db: redo (not marked given), no check-proof run, left to the batch census
+22:47:21 run 46044995409.1 (check-proof #9708): no artifact yet (try 2)
+22:47:21 run 46044972938.1 (check-proof #9706): no artifact yet (try 2)
+22:47:21 #90542 head 109867daa05f: redo (not marked given), no check-proof run, left to the batch census
+22:47:21 #90547 head d125c52bfdf6: redo (not marked given), no check-proof run, left to the batch census
+22:47:22 #90549 head 85c76c607216: redo (not marked given), no check-proof run, left to the batch census
+22:47:22 #90550 head f454675dc795: redo (not marked given), no check-proof run, left to the batch census
+22:47:22 run 46045000983.1 (check-proof #9710): no artifact yet (try 2)
+22:47:22 run 46044994951.1 (check-proof #9709): no artifact yet (try 2)
+22:47:22 #90564 head 2d83cdd7e700: redo (not marked given), no check-proof run, left to the batch census
+22:47:22 #90566 head 6696f7ae2437: redo (not marked given), no check-proof run, left to the batch census
+22:47:23 #90570 head 34ba3e89c42a: redo (not marked given), no check-proof run, left to the batch census
+22:47:23 #90572 head b2bf5b4e12a3: redo (not marked given), no check-proof run, left to the batch census
+22:47:23 run 46045012622.1 (check-proof #9711): no artifact yet (try 2)
+22:47:23 run 46045021732.1 (check-proof #9712): no artifact yet (try 2)
+22:47:23 #90602 head 85a2ca0c2c53: redo (not marked given), no check-proof run, left to the batch census
+22:47:23 #90603 head d4aa7f4a5810: redo (not marked given), no check-proof run, left to the batch census
+22:47:24 #90614 head bebeafbdd99e: redo (not marked given), no check-proof run, left to the batch census
+22:47:24 #90630 head bc7276eb6de5: redo (not marked given), no check-proof run, left to the batch census
+22:47:24 run 46045025736.1 (check-proof #9714): no artifact yet (try 2)
+22:47:24 run 46045025333.1 (check-proof #9713): no artifact yet (try 2)
+22:47:24 #90631 head f3f6612af010: redo (not marked given), no check-proof run, left to the batch census
+22:47:24 #90639 head 0d34a2d7346b: redo (not marked given), no check-proof run, left to the batch census
+22:47:25 run 46045029884.1 (check-proof #9715): no artifact yet (try 2)
+22:47:25 run 46045039279.1 (check-proof #9716): no artifact yet (try 2)
+22:47:26 run 46045045036.1 (check-proof #9717): no artifact yet (try 2)
+22:47:26 run 46045050056.1 (check-proof #9718): no artifact yet (try 2)
+22:47:27 run 46045058254.1 (check-proof #9719): no artifact yet (try 2)
+22:47:27 run 46045059628.1 (check-proof #9720): no artifact yet (try 2)
+22:47:28 run 46045078382.1 (check-proof #9721): no artifact yet (try 2)
+22:47:28 run 46045076878.1 (check-proof #9722): no artifact yet (try 2)
+22:47:29 run 46045098532.1 (check-proof #9725): no artifact yet (try 2)
+22:47:29 run 46045079372.1 (check-proof #9723): no artifact yet (try 2)
+22:47:30 run 46045102752.1 (check-proof #9726): no artifact yet (try 2)
+22:47:30 run 46045102676.1 (check-proof #9727): no artifact yet (try 2)
+22:47:31 run 46045109752.1 (check-proof #9729): no artifact yet (try 2)
+22:47:31 run 46045105933.1 (check-proof #9728): no artifact yet (try 2)
+22:47:33 run 46045110744.1 (check-proof #9731): no artifact yet (try 2)
+22:47:33 run 46045113609.1 (check-proof #9730): no artifact yet (try 2)
+22:47:34 run 46045122024.1 (check-proof #9732): no artifact yet (try 2)
+22:47:34 run 46045126161.1 (check-proof #9733): no artifact yet (try 2)
+22:47:35 run 46045130552.1 (check-proof #9735): no artifact yet (try 2)
+22:47:35 run 46045127688.1 (check-proof #9734): no artifact yet (try 2)
+22:47:36 run 46045138178.1 (check-proof #9737): no artifact yet (try 2)
+22:47:36 run 46045133157.1 (check-proof #9736): no artifact yet (try 2)
+22:47:37 run 46045140642.1 (check-proof #9738): no artifact yet (try 2)
+22:47:37 run 46045150750.1 (check-proof #9739): no artifact yet (try 2)
+22:47:38 run 46045161736.1 (check-proof #9742): no artifact yet (try 2)
+22:47:38 run 46045154464.1 (check-proof #9740): no artifact yet (try 2)
+22:47:39 run 46045172714.1 (check-proof #9743): no artifact yet (try 2)
+22:47:39 run 46045193287.1 (check-proof #9744): no artifact yet (try 2)
+22:47:40 run 46045206524.1 (check-proof #9746): no artifact yet (try 2)
+22:47:40 run 46045210032.1 (check-proof #9747): no artifact yet (try 2)
+22:47:41 run 46045217074.1 (check-proof #9748): no artifact yet (try 2)
+22:47:41 run 46045219274.1 (check-proof #9750): no artifact yet (try 2)
+22:47:42 run 46045230133.1 (check-proof #9751): no artifact yet (try 2)
+22:47:42 run 46045238873.1 (check-proof #9752): no artifact yet (try 2)
+22:47:43 run 46045237532.1 (check-proof #9753): no artifact yet (try 2)
+22:47:43 run 46045243567.1 (check-proof #9754): no artifact yet (try 2)
+22:47:44 run 46045247403.1 (check-proof #9755): no artifact yet (try 2)
+22:47:44 run 46045259115.1 (check-proof #9756): no artifact yet (try 2)
+22:47:45 run 46045259928.1 (check-proof #9758): no artifact yet (try 2)
+22:47:45 run 46045266886.1 (check-proof #9759): no artifact yet (try 2)
+22:47:46 run 46045292874.1 (check-proof #9761): no artifact yet (try 2)
+22:47:46 run 46045273289.1 (check-proof #9760): no artifact yet (try 2)
+22:47:47 run 46045295453.1 (check-proof #9762): no artifact yet (try 2)
+22:47:47 run 46045312595.1 (check-proof #9763): no artifact yet (try 2)
+22:47:48 run 46045321520.1 (check-proof #9764): no artifact yet (try 2)
+22:47:48 run 46045333248.1 (check-proof #9766): no artifact yet (try 2)
+22:47:49 run 46045331817.1 (check-proof #9767): no artifact yet (try 2)
+22:47:49 run 46045340405.1 (check-proof #9768): no artifact yet (try 2)
+22:47:50 run 46045351418.1 (check-proof #9769): no artifact yet (try 2)
+22:47:50 run 46045351456.1 (check-proof #9770): no artifact yet (try 2)
+22:47:51 run 46045354253.1 (check-proof #9771): no artifact yet (try 2)
+22:47:51 run 46045361878.1 (check-proof #9772): no artifact yet (try 2)
+22:47:53 run 46045363716.1 (check-proof #9773): no artifact yet (try 2)
+22:47:53 run 46045366779.1 (check-proof #9774): no artifact yet (try 2)
+22:47:54 run 46045376716.1 (check-proof #9776): no artifact yet (try 2)
+22:47:54 run 46045374459.1 (check-proof #9775): no artifact yet (try 2)
+22:47:55 run 46045385041.1 (check-proof #9777): no artifact yet (try 2)
+22:47:55 run 46045399396.1 (check-proof #9778): no artifact yet (try 2)
+22:47:56 run 46045406693.1 (check-proof #9780): no artifact yet (try 2)
+22:47:56 run 46045399565.1 (check-proof #9779): no artifact yet (try 2)
+22:47:57 run 46045423359.1 (check-proof #9782): no artifact yet (try 2)
+22:47:57 run 46045415781.1 (check-proof #9781): no artifact yet (try 2)
+22:47:58 run 46045431964.1 (check-proof #9783): no artifact yet (try 2)
+22:47:58 run 46045456628.1 (check-proof #9784): no artifact yet (try 2)
+22:47:59 run 46045466112.1 (check-proof #9787): no artifact yet (try 2)
+22:47:59 run 46045504459.1 (check-proof #9788): no artifact yet (try 2)
+22:48:00 run 46045515258.1 (check-proof #9790): no artifact yet (try 2)
+22:48:00 run 46045520740.1 (check-proof #9791): no artifact yet (try 2)
+22:48:01 run 46045542455.1 (check-proof #9792): no artifact yet (try 2)
+22:48:01 run 46045547738.1 (check-proof #9793): no artifact yet (try 2)
+22:48:02 run 46045557463.1 (check-proof #9794): no artifact yet (try 2)
+22:48:02 run 46045562467.1 (check-proof #9795): no artifact yet (try 2)
+22:48:03 run 46045573134.1 (check-proof #9796): no artifact yet (try 2)
+22:48:03 run 46045594546.1 (check-proof #9797): no artifact yet (try 2)
+22:48:04 run 46045656361.1 (check-proof #9799): no artifact yet (try 2)
+22:48:04 run 46045652483.1 (check-proof #9798): no artifact yet (try 2)
+22:48:05 run 46045694248.1 (check-proof #9801): no artifact yet (try 2)
+22:48:05 run 46045768388.1 (check-proof #9802): no artifact yet (try 2)
+22:48:06 run 46045840659.1 (check-proof #9803): no artifact yet (try 2)
+22:48:06 run 46045879624.1 (check-proof #9804): no artifact yet (try 2)
+22:48:07 run 46045923200.1 (check-proof #9807): no artifact yet (try 2)
+22:48:07 run 46045919920.1 (check-proof #9806): no artifact yet (try 2)
+22:48:08 run 46045930353.1 (check-proof #9808): no artifact yet (try 2)
+22:48:08 run 46045940141.1 (check-proof #9809): no artifact yet (try 2)
+22:48:09 run 46045977248.1 (check-proof #9811): no artifact yet (try 2)
+22:48:09 run 46045945414.1 (check-proof #9810): no artifact yet (try 2)
+22:48:10 run 46045995785.1 (check-proof #9813): no artifact yet (try 2)
+22:48:10 run 46045992860.1 (check-proof #9812): no artifact yet (try 2)
+22:48:12 run 46046028114.1 (check-proof #9815): no artifact yet (try 2)
+22:48:12 run 46046016472.1 (check-proof #9814): no artifact yet (try 2)
+22:48:13 run 46046032395.1 (check-proof #9816): no artifact yet (try 2)
+22:48:13 run 46046044276.1 (check-proof #9817): no artifact yet (try 2)
+22:48:14 run 46046053679.1 (check-proof #9819): no artifact yet (try 2)
+22:48:14 run 46046051343.1 (check-proof #9818): no artifact yet (try 2)
+22:48:15 run 46046060395.1 (check-proof #9820): no artifact yet (try 2)
+22:48:15 run 46046067342.1 (check-proof #9821): no artifact yet (try 2)
+22:48:16 run 46046068505.1 (check-proof #9822): no artifact yet (try 2)
+22:48:16 run 46046082884.1 (check-proof #9824): no artifact yet (try 2)
+22:48:17 run 46046094078.1 (check-proof #9826): no artifact yet (try 2)
+22:48:17 run 46046087994.1 (check-proof #9825): no artifact yet (try 2)
+22:48:18 run 46046093750.1 (check-proof #9827): no artifact yet (try 2)
+22:48:18 run 46046106116.1 (check-proof #9828): no artifact yet (try 2)
+22:48:19 run 46046125776.1 (check-proof #9831): no artifact yet (try 2)
+22:48:19 run 46046119768.1 (check-proof #9830): no artifact yet (try 2)
+22:48:20 run 46046157043.1 (check-proof #9834): no artifact yet (try 2)
+22:48:20 run 46046146314.1 (check-proof #9832): no artifact yet (try 2)
+22:48:21 run 46046173824.1 (check-proof #9836): no artifact yet (try 2)
+22:48:21 run 46046167755.1 (check-proof #9835): no artifact yet (try 2)
+22:48:21 #90645 head 6128666fdf20: redo (not marked given), no check-proof run, left to the batch census
+22:48:22 #90646 head 6278c83b9e6c: redo (not marked given), no check-proof run, left to the batch census
+22:48:22 #90648 head b530b4cd4831: redo (not marked given), no check-proof run, left to the batch census
+22:48:22 run 46046186370.1 (check-proof #9838): no artifact yet (try 2)
+22:48:22 run 46046183367.1 (check-proof #9837): no artifact yet (try 2)
+22:48:22 #90650 head 725d9bd0c1b3: redo (not marked given), no check-proof run, left to the batch census
+22:48:22 #90651 head d857430f967d: redo (not marked given), no check-proof run, left to the batch census
+22:48:23 #90653 head 749e2f5822e7: redo (not marked given), no check-proof run, left to the batch census
+22:48:23 #90669 head 21d4cbdd4f3c: redo (not marked given), no check-proof run, left to the batch census
+22:48:23 #90670 head dbce60f6ff2d: redo (not marked given), no check-proof run, left to the batch census
+22:48:24 #90681 head e92cf0d819be: redo (not marked given), no check-proof run, left to the batch census
+22:48:24 #90687 head 44ccc54d7756: redo (not marked given), no check-proof run, left to the batch census
+22:48:24 #90694 head 5297a4edb2c9: redo (not marked given), no check-proof run, left to the batch census
+22:48:24 #90705 head 7e23a9e442a3: redo (not marked given), no check-proof run, left to the batch census
+22:48:24 #90707 head b422661b2608: redo (not marked given), no check-proof run, left to the batch census
+22:48:25 #90709 head 5bdf89a40acc: redo (not marked given), no check-proof run, left to the batch census
+22:48:25 #90710 head 3f1fdc780755: redo (not marked given), no check-proof run, left to the batch census
+22:48:25 #90721 head e43704ceacb5: redo (not marked given), no check-proof run, left to the batch census
+22:48:25 #90723 head 4fa8ab6d0feb: redo (not marked given), no check-proof run, left to the batch census
+22:48:26 run 46046190356.1 (check-proof #9839): no artifact yet (try 2)
+22:48:26 run 46046199981.1 (check-proof #9841): no artifact yet (try 2)
+22:48:26 #90726 head e3650ea25829: redo (not marked given), no check-proof run, left to the batch census
+22:48:26 #90734 head a23f0359843a: redo (not marked given), no check-proof run, left to the batch census
+22:48:26 #90737 head 70185dc45af6: redo (not marked given), no check-proof run, left to the batch census
+22:48:27 run 46046217158.1 (check-proof #9843): no artifact yet (try 2)
+22:48:27 run 46046207106.1 (check-proof #9842): no artifact yet (try 2)
+22:48:28 run 46046233139.1 (check-proof #9845): no artifact yet (try 2)
+22:48:28 run 46046257808.1 (check-proof #9846): no artifact yet (try 2)
+22:48:29 run 46046267848.1 (check-proof #9848): no artifact yet (try 2)
+22:48:29 run 46046263315.1 (check-proof #9847): no artifact yet (try 2)
+22:48:30 run 46046313297.1 (check-proof #9850): no artifact yet (try 2)
+22:48:30 run 46046326927.1 (check-proof #9851): no artifact yet (try 2)
+22:48:31 run 46046338809.1 (check-proof #9853): no artifact yet (try 2)
+22:48:31 run 46046332179.1 (check-proof #9852): no artifact yet (try 2)
+22:48:32 run 46046345501.1 (check-proof #9856): no artifact yet (try 2)
+22:48:32 run 46046341714.1 (check-proof #9854): no artifact yet (try 2)
+22:48:33 run 46046360057.1 (check-proof #9860): no artifact yet (try 2)
+22:48:33 run 46046377412.1 (check-proof #9864): no artifact yet (try 2)
+22:48:34 run 46046412358.1 (check-proof #9872): no artifact yet (try 2)
+22:48:34 run 46046379759.1 (check-proof #9865): no artifact yet (try 2)
+22:48:35 run 46046423319.1 (check-proof #9874): no artifact yet (try 2)
+22:48:35 run 46046417179.1 (check-proof #9873): no artifact yet (try 2)
+22:48:36 run 46046467916.1 (check-proof #9881): no artifact yet (try 2)
+22:48:36 run 46046462386.1 (check-proof #9880): no artifact yet (try 2)
+22:48:37 run 46046534327.1 (check-proof #9888): no artifact yet (try 2)
+22:48:37 run 46046540842.1 (check-proof #9889): no artifact yet (try 2)
+22:48:38 run 46046565920.1 (check-proof #9892): no artifact yet (try 2)
+22:48:38 run 46046543263.1 (check-proof #9890): no artifact yet (try 2)
+22:48:39 run 46046586792.1 (check-proof #9896): no artifact yet (try 2)
+22:48:39 run 46046578963.1 (check-proof #9895): no artifact yet (try 2)
+22:48:40 run 46046614746.1 (check-proof #9898): no artifact yet (try 2)
+22:48:40 run 46046608041.1 (check-proof #9897): no artifact yet (try 2)
+22:48:41 run 46046633793.1 (check-proof #9900): no artifact yet (try 2)
+22:48:41 run 46046661444.1 (check-proof #9902): no artifact yet (try 2)
+22:48:42 run 46046683054.1 (check-proof #9908): no artifact yet (try 2)
+22:48:42 run 46046684072.1 (check-proof #9906): no artifact yet (try 2)
+22:48:44 run 46046703555.1 (check-proof #9911): no artifact yet (try 2)
+22:48:44 run 46046696079.1 (check-proof #9910): no artifact yet (try 2)
+22:48:45 run 46046756546.1 (check-proof #9915): no artifact yet (try 2)
+22:48:45 run 46046758155.1 (check-proof #9916): no artifact yet (try 2)
+22:48:46 run 46046769423.1 (check-proof #9917): no artifact yet (try 2)
+22:48:46 run 46046799189.1 (check-proof #9921): no artifact yet (try 2)
+22:48:47 run 46046823755.1 (check-proof #9927): no artifact yet (try 2)
+22:48:47 run 46046828167.1 (check-proof #9928): no artifact yet (try 2)
+22:48:48 run 46046831255.1 (check-proof #9929): no artifact yet (try 2)
+22:48:48 run 46046855147.1 (check-proof #9931): no artifact yet (try 2)
+22:48:49 run 46046854383.1 (check-proof #9932): no artifact yet (try 2)
+22:48:49 run 46046891815.1 (check-proof #9938): no artifact yet (try 2)
+22:48:50 run 46046903897.1 (check-proof #9940): no artifact yet (try 2)
+22:48:50 run 46046896409.1 (check-proof #9939): no artifact yet (try 2)
+22:48:51 run 46046913426.1 (check-proof #9941): no artifact yet (try 2)
+22:48:51 run 46046913531.1 (check-proof #9942): no artifact yet (try 2)
+22:48:52 run 46046940580.1 (check-proof #9947): no artifact yet (try 2)
+22:48:52 run 46046971800.1 (check-proof #9949): no artifact yet (try 2)
+22:48:53 run 46046994634.1 (check-proof #9951): no artifact yet (try 2)
+22:48:53 run 46046993964.1 (check-proof #9952): no artifact yet (try 2)
+22:48:54 run 46047015905.1 (check-proof #9955): no artifact yet (try 2)
+22:48:54 run 46047047861.1 (check-proof #9963): no artifact yet (try 2)
+22:48:55 run 46047074514.1 (check-proof #9966): no artifact yet (try 2)
+22:48:55 run 46047067676.1 (check-proof #9965): no artifact yet (try 2)
+22:48:56 run 46047115891.1 (check-proof #9974): no artifact yet (try 2)
+22:48:56 run 46047093582.1 (check-proof #9969): no artifact yet (try 2)
+22:48:57 run 46047146822.1 (check-proof #9978): no artifact yet (try 2)
+22:48:57 run 46047132580.1 (check-proof #9976): no artifact yet (try 2)
+22:48:58 run 46047161567.1 (check-proof #9982): no artifact yet (try 2)
+22:48:58 run 46047226439.1 (check-proof #9998): no artifact yet (try 2)
+22:49:52 #90739 head 551f486720d1: redo (not marked given), no check-proof run, left to the batch census
+22:49:53 #90740 head bf1ec8d91070: redo (not marked given), no check-proof run, left to the batch census
+22:49:53 #90767 head 6f68aac13cb6: redo (not marked given), no check-proof run, left to the batch census
+22:49:53 #90774 head e2b5afb7f6d4: redo (not marked given), no check-proof run, left to the batch census
+22:49:54 #90798 head 07c86d053735: redo (not marked given), no check-proof run, left to the batch census
+22:49:54 #90799 head 38b98da0aa99: redo (not marked given), no check-proof run, left to the batch census
+22:49:54 #90811 head 2d45f52f68e6: redo (not marked given), no check-proof run, left to the batch census
+22:49:54 #90812 head f90269f07d98: redo (not marked given), no check-proof run, left to the batch census
+22:49:55 #90849 head f4037f053081: redo (not marked given), no check-proof run, left to the batch census
+22:49:55 #90856 head 610b0dc69005: redo (not marked given), no check-proof run, left to the batch census
+22:49:55 #90857 head 5c6a3dedb895: redo (not marked given), no check-proof run, left to the batch census
+22:49:55 #90861 head c17dd339ccf1: redo (not marked given), no check-proof run, left to the batch census
+22:49:56 #90871 head 63f240138efa: redo (not marked given), no check-proof run, left to the batch census
+22:49:56 #90872 head 7bcecbbdf2f2: redo (not marked given), no check-proof run, left to the batch census
+22:49:56 #90887 head 648bc1c7f0c7: redo (not marked given), no check-proof run, left to the batch census
+22:49:56 #90889 head 6f35b60c9ea8: redo (not marked given), no check-proof run, left to the batch census
+22:49:57 #90891 head 4dedaa3e4251: redo (not marked given), no check-proof run, left to the batch census
+22:49:57 #90897 head fd75223a433d: redo (not marked given), no check-proof run, left to the batch census
+22:49:57 #90899 head 23f9e11c91f1: redo (not marked given), no check-proof run, left to the batch census
+22:49:58 #90904 head a86d6bb15f85: redo (not marked given), no check-proof run, left to the batch census
+22:51:01 #90939 head dd4c07949d6e: redo (not marked given), no check-proof run, left to the batch census
+22:51:01 #90945 head ac23690f0e4c: redo (not marked given), no check-proof run, left to the batch census
+22:51:01 #90948 head 6eed40da6ab8: redo (not marked given), no check-proof run, left to the batch census
+22:51:01 #90949 head 375e0649d212: redo (not marked given), no check-proof run, left to the batch census
+22:51:02 #90952 head 3ed72d378915: redo (not marked given), no check-proof run, left to the batch census
+22:51:02 #90954 head c179a3bdfb65: redo (not marked given), no check-proof run, left to the batch census
+22:51:02 #90955 head df49d704e49a: redo (not marked given), no check-proof run, left to the batch census
+22:51:02 #90960 head 302524e78661: redo (not marked given), no check-proof run, left to the batch census
+22:51:03 #90964 head 41b1fa4271d2: redo (not marked given), no check-proof run, left to the batch census
+22:51:03 #90969 head 84633c32cd2a: redo (not marked given), no check-proof run, left to the batch census
+22:51:03 #90972 head 2a3c292a5744: redo (not marked given), no check-proof run, left to the batch census
+22:51:04 #90981 head 09a3d1d5048d: redo (not marked given), no check-proof run, left to the batch census
+22:51:04 #90986 head f0b93f4fb9b4: redo (not marked given), no check-proof run, left to the batch census
+22:51:04 #90987 head e4f194de0a3b: redo (not marked given), no check-proof run, left to the batch census
+22:51:04 #91038 head 193a05983895: redo (not marked given), no check-proof run, left to the batch census
+22:51:05 #91047 head e5cc23151f09: redo (not marked given), no check-proof run, left to the batch census
+22:51:05 #91070 head cdfff120672c: redo (not marked given), no check-proof run, left to the batch census
+22:51:05 #91074 head 27e20b2e8e42: redo (not marked given), no check-proof run, left to the batch census
+22:51:05 #91075 head deb78dbb72d2: redo (not marked given), no check-proof run, left to the batch census
+22:51:06 #91077 head 0f7a2b51566f: redo (not marked given), no check-proof run, left to the batch census
+22:52:01 merger: batch-check request refused
+22:52:30 #91078 head 0ff2805faa05: redo (not marked given), no check-proof run, left to the batch census
+22:52:31 #91081 head b62bd4628608: redo (not marked given), no check-proof run, left to the batch census
+22:52:31 #91082 head 4e7272dc8edd: redo (not marked given), no check-proof run, left to the batch census
+22:52:31 #91092 head a83f98a73de8: redo (not marked given), no check-proof run, left to the batch census
+22:52:31 #91097 head 91082fbbcabc: redo (not marked given), no check-proof run, left to the batch census
+22:52:32 #91114 head 402512eab6da: redo (not marked given), no check-proof run, left to the batch census
+22:52:32 #91125 head dbc557521dac: redo (not marked given), no check-proof run, left to the batch census
+22:52:32 #91128 head c53f7a858974: redo (not marked given), no check-proof run, left to the batch census
+22:52:33 #91176 head a33bf8b5b3eb: redo (not marked given), no check-proof run, left to the batch census
+22:52:33 #91189 head b12246a5ea87: redo (not marked given), no check-proof run, left to the batch census
+22:52:33 #91196 head a703b39cc0c8: redo (not marked given), no check-proof run, left to the batch census
+22:52:33 #91242 head dfe4027e5d90: redo (not marked given), no check-proof run, left to the batch census
+22:52:34 #91253 head fe0d06d7188b: redo (not marked given), no check-proof run, left to the batch census
+22:52:34 #91263 head 9d811c4521d2: redo (not marked given), no check-proof run, left to the batch census
+22:52:34 #91273 head 749fcf65e933: redo (not marked given), no check-proof run, left to the batch census
+22:52:34 #91281 head 079376754067: redo (not marked given), no check-proof run, left to the batch census
+22:52:35 #91284 head dc83296f5d55: redo (not marked given), no check-proof run, left to the batch census
+22:52:35 #91285 head 9c6c64a0b264: redo (not marked given), no check-proof run, left to the batch census
+22:52:35 #91287 head 2a23442fa250: redo (not marked given), no check-proof run, left to the batch census
+22:52:35 #91289 head 15e66deba5a3: redo (not marked given), no check-proof run, left to the batch census
+22:53:38 #91290 head 2d1032723859: redo (not marked given), no check-proof run, left to the batch census
+22:53:39 #91291 head d8583224028b: redo (not marked given), no check-proof run, left to the batch census
+22:53:39 #91296 head 21942f55a92c: redo (not marked given), no check-proof run, left to the batch census
+22:53:39 #91298 head 948fe2aa4e40: redo (not marked given), no check-proof run, left to the batch census
+22:53:39 #91301 head 23831ffa6e50: redo (not marked given), no check-proof run, left to the batch census
+22:53:40 #91307 head 899c0e1cb821: redo (not marked given), no check-proof run, left to the batch census
+22:53:40 #91324 head a1b2c1bea6e2: redo (not marked given), no check-proof run, left to the batch census
+22:53:40 #91334 head 17d19810487c: redo (not marked given), no check-proof run, left to the batch census
+22:53:40 #91336 head 2e6e21cdcc0e: redo (not marked given), no check-proof run, left to the batch census
+22:53:41 #91337 head 26e2d7143e84: redo (not marked given), no check-proof run, left to the batch census
+22:53:41 #91347 head b7200f67f9a2: redo (not marked given), no check-proof run, left to the batch census
+22:53:41 #91349 head 8bd90d53af38: redo (not marked given), no check-proof run, left to the batch census
+22:53:42 #88015 head b8ceb58eb613: redo (not marked given), no check-proof run, left to the batch census
+22:53:42 #88227 head bb084b6be6bf: redo (not marked given), no check-proof run, left to the batch census
+22:53:42 #90025 head 9a1071cde5bd: redo (not marked given), no check-proof run, left to the batch census
+22:53:42 #90928 head ee550bc490fb: redo (not marked given), no check-proof run, left to the batch census
+22:53:43 #91115 head bf567215cc79: redo (not marked given), no check-proof run, left to the batch census
+22:57:04 merger: batch-check request refused
+23:02:05 merger: batch-check request refused
+23:07:10 merger: batch-check request refused
+23:12:12 merger: batch-check request refused
+23:17:13 merger: batch-check request refused
+23:22:19 merger: batch-check request refused
+23:27:30 merger: batch-check request refused
+23:32:28 merger: batch-check request refused
+23:36:57 latency watch: /solved cold render 4.069313 s (HTTP 200)
+23:37:34 merger: batch-check request refused
+23:42:41 merger: batch-check request refused
+00:07:15 latency watch: /solved cold render 4.976476 s (HTTP 200)
+01:37:51 latency watch: /solved cold render 6.606801 s (HTTP 200)
+02:08:03 latency watch: /solved cold render 8.510738 s (HTTP 200)
+03:08:49 latency watch: /solved cold render 4.282535 s (HTTP 200)
